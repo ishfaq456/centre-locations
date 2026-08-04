@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examination Centre Locations</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f3f5f7;color:#222}
+header{background:#0b5ed7;color:#fff;padding:18px;text-align:center;font-size:22px;font-weight:bold}
+.container{padding:15px;max-width:700px;margin:auto}
+#search{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px;box-sizing:border-box;margin-bottom:15px}
+details{background:#fff;border-radius:10px;margin-bottom:12px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+summary{padding:14px;font-weight:bold;font-size:18px;cursor:pointer}
+.card{padding:12px 16px;border-top:1px solid #eee}
+.code{font-weight:bold;color:#0b5ed7}
+a.btn{display:inline-block;margin-top:8px;background:#198754;color:#fff;text-decoration:none;padding:10px 14px;border-radius:8px}
+small{color:#666}
+</style>
+<script>
+function searchCentre(){
+ const q=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('.card').forEach(c=>{
+   c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none';
+ });
+}
+</script>
+</head>
+<body>
+<header>Examination Centre Locations</header>
+<div class="container">
+<input id="search" onkeyup="searchCentre()" placeholder="Search by centre name or code...">
+
+<details><summary>ANANTNAG</summary><div class="card"><div class="code">ANT-01</div><div>Imamia Public Sec. School Hardukathal Sofipora, Wullarhama Anantnag</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">ANT-02</div><div>Olive Public School, Shangus, Nowgam, Anantnag</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">ANT-03</div><div>Whiz Kids School, Batingoo, Anantnag</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>BARAMULLA</summary><div class="card"><div class="code">BRM-01</div><div>Islamiya Public High School Baramulla Opp. Gulnar Park</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">BRM-02</div><div>MTM FOUNDATION SCHOOL CHANDILORA (TMG)</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">BRM-03</div><div>MMK Public High School Nehalpora Pattan</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">BRM-04</div><div>GOVT. MODEL HIGHER SECONDARY SCHOOL KUNZER</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">BRM-05</div><div>Lam Springdales Public School Palhalan - Pattan</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>BUDGAM</summary><div class="card"><div class="code">BDG-01</div><div>STAR PUBLIC SCHOOL CHADOORA BUDGAM</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>GANDERBAL</summary><div class="card"><div class="code">GDB-01</div><div>New Moonland Public School (Giraj Ganderbal)</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>KULGAM</summary><div class="card"><div class="code">KGM-01</div><div>Hussaini Hanfia Public School D K Marg</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">KGM-02</div><div>Target NEET Coaching Institute Kulgam</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">KGM-03</div><div>NEW HORIZON INSTITIUE OF SEC.EDUCATION YARIPORA KULGAM</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>PULWAMA</summary><div class="card"><div class="code">PLW-01</div><div>Skylark Institue Of Education Pulwama</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">PLW-02</div><div>Green Meadows Educational Institute Frestabal Pampore</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">PLW-03</div><div>GREEN VALLEY Public School LASSIPORA</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">PLW-04</div><div>HANFIA ISLAMIA HIGH SCHOOL WEYAN PULWAMA</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>SHOPIAN</summary><div class="card"><div class="code">SHP-01</div><div>JAMIA IRFAN UL QURAN INTERNATIONAL WOYEN IMAM SHAIB SHOPIAN</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details><details><summary>SRINAGAR</summary><div class="card"><div class="code">SRN-01</div><div>Iqbal Islamia Mission High School, Kransangi Brein</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div><div class="card"><div class="code">SRN-02</div><div>Salsabeel Education Institute, PC Depot Qamarwari</div><a class="btn" href="https://maps.app.goo.gl/h29ZrD6dktFe8Yf18" target="_blank">📍 Get Directions</a></div></details></div></body></html>
